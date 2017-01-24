@@ -22,7 +22,6 @@
   * Star1000
   * アルゴリズム マスター
 
-# todo
+# self growth graph
 
-成長を追えるようにする。  
-グラフで1発で分かるように。
+https://docs.google.com/spreadsheets/d/1-Hniu3YoXmj4Ewu8CUhNAXrMP788fPZQwWnnkOUITbs/edit?usp=sharing
